@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# Output files (optional - uncomment to ignore)
+# market_trends.json
+# market_trends.txt
+
+# OS files
+.DS_Store
+Thumbs.db
